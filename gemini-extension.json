@@ -1,7 +1,8 @@
 {
   "name": "whoisfreaks",
-  "version": "1.0.0",
-  "description": "The official WhoisFreaks extension gives Gemini CLI 28 tools for live, historical and reverse WHOIS, DNS lookups and history, subdomains, SSL certificates, IP geolocation and reputation, domain availability and reputation, typosquatting, and newly registered and dropped domains.",
+  "version": "1.0.1",
+  "description": "The official WhoisFreaks extension gives Gemini CLI 28 tools for live, historical and reverse WHOIS, IP and ASN WHOIS, DNS lookups and history, subdomains, SSL certificates, IP geolocation and reputation, domain availability and reputation, typosquatting, website contact details, signup fraud checks, and newly registered and dropped domains.",
+  "contextFileName": "GEMINI.md",
   "mcpServers": {
     "whoisfreaks": {
       "httpUrl": "https://mcp.whoisfreaks.com/mcp",
