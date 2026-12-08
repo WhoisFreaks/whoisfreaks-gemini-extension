@@ -3,13 +3,15 @@
 The official WhoisFreaks extension gives Gemini CLI 28 tools. They cover:
 
 - live, historical and reverse WHOIS
+- IP and ASN WHOIS
 - DNS lookups and history
 - subdomains and SSL certificates
 - IP geolocation and reputation
 - domain availability and reputation, and typosquatting
+- website contact details and signup fraud checks
 - newly registered and dropped domains
 
-The extension connects to the hosted [WhoisFreaks MCP server](https://github.com/WhoisFreaks/whoisfreaks-mcp-server) at `https://mcp.whoisfreaks.com/mcp`. There is nothing to run locally.
+The extension connects to the hosted [WhoisFreaks MCP server](https://github.com/WhoisFreaks/whoisfreaks-mcp-server) at `https://mcp.whoisfreaks.com/mcp`. There is nothing to run locally. Its `GEMINI.md` tells Gemini which tool fits which question and what each one costs.
 
 Install the extension:
 
@@ -39,6 +41,7 @@ After installing, restart Gemini CLI and ask, for example:
 - `Show the WHOIS history of example.com.`
 - `Which domains point to the IP 8.8.8.8?`
 - `Find registered lookalike domains of my brand acme.`
+- `What emails and phone numbers does cloudflare.com publish?`
 - `How many credits have I used on my WhoisFreaks key?`
 
 ## Data and privacy
